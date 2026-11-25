@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-09-14",
+  "lastVerified": "2026-11-25",
   "headOfState": "King Charles III",
   "governorGeneral": "Louise Arbour",
   "primeMinister": "Mark Carney",
@@ -30,12 +30,12 @@
         "en": "British Columbia",
         "fr": "de la Colombie-Britannique"
       },
-      "premier": "David Eby",
+      "premier": "Lorne Doerkson",
       "crownRepresentative": "Wendy Cocchia",
-      "oppositionLeader": "John Rustad",
+      "oppositionLeader": "Jennifer Whiteside",
       "governingParty": {
-        "en": "New Democratic Party",
-        "fr": "Nouveau Parti démocratique"
+        "en": "Conservative Party",
+        "fr": "Parti conservateur"
       },
       "inName": {
         "en": "in British Columbia",
@@ -142,7 +142,7 @@
         "fr": "du Nunavut"
       },
       "premier": "John Main",
-      "crownRepresentative": "Eva Aariak",
+      "crownRepresentative": "Lew Philip (acting)",
       "oppositionLeader": {
         "en": "None (consensus government)",
         "fr": "Aucun (gouvernement de consensus)"
@@ -198,12 +198,12 @@
         "en": "Quebec",
         "fr": "du Québec"
       },
-      "premier": "Christine Fréchette",
+      "premier": "Paul St-Pierre Plamondon",
       "crownRepresentative": "Manon Jeannotte",
-      "oppositionLeader": "Marwah Rizqy",
+      "oppositionLeader": "Charles Milliard",
       "governingParty": {
-        "en": "Coalition Avenir Québec",
-        "fr": "Coalition Avenir Québec"
+        "en": "Parti Québécois",
+        "fr": "Parti québécois"
       },
       "inName": {
         "en": "in Quebec",
