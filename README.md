@@ -9,7 +9,7 @@ This project is not affiliated with Immigration, Refugees and Citizenship Canada
 
 ## Develop
 
-Requires Node 22.12 or newer.
+Requires Node 26.13 (LTS) or newer.
 
 ```sh
 npm install
