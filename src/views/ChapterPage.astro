@@ -84,22 +84,32 @@ const locale = localeFromPathname(Astro.url.pathname);
         showOfficials && current && (
           <>
             <dl class="officials">
-              <dt data-i18n="chapter.headOfState">Head of State</dt>
-              <dd class="lang-en">{current.headOfState}</dd>
-              <dd class="lang-fr">{current.headOfState.replace('King ', 'roi ')}</dd>
-              <dt data-i18n="chapter.gg">Governor General</dt>
-              <dd>{current.governorGeneral}</dd>
-              <dt data-i18n="chapter.pm">Prime Minister</dt>
-              <dd>{current.primeMinister}</dd>
-              <dt data-i18n="chapter.speaker">Speaker of the House</dt>
-              <dd>{current.speakerOfTheHouse}</dd>
-              <dt data-i18n="chapter.party">Party in power</dt>
-              <dd class="lang-en">{current.partyInPower}</dd>
-              <dd class="lang-fr">
-                {current.partyInPower === 'Liberal Party of Canada'
-                  ? 'Parti libéral du Canada'
-                  : current.partyInPower}
-              </dd>
+              <div>
+                <dt data-i18n="chapter.headOfState">Head of State</dt>
+                <dd class="lang-en">{current.headOfState}</dd>
+                <dd class="lang-fr">{current.headOfState.replace('King ', 'roi ')}</dd>
+              </div>
+              <div>
+                <dt data-i18n="chapter.gg">Governor General</dt>
+                <dd>{current.governorGeneral}</dd>
+              </div>
+              <div>
+                <dt data-i18n="chapter.pm">Prime Minister</dt>
+                <dd>{current.primeMinister}</dd>
+              </div>
+              <div>
+                <dt data-i18n="chapter.speaker">Speaker of the House</dt>
+                <dd>{current.speakerOfTheHouse}</dd>
+              </div>
+              <div>
+                <dt data-i18n="chapter.party">Party in power</dt>
+                <dd class="lang-en">{current.partyInPower}</dd>
+                <dd class="lang-fr">
+                  {current.partyInPower === 'Liberal Party of Canada'
+                    ? 'Parti libéral du Canada'
+                    : current.partyInPower}
+                </dd>
+              </div>
             </dl>
             <p class="verified lang-en">Officials last checked {current.lastVerified}.</p>
             <p class="verified lang-fr">Dirigeants vérifiés le {current.lastVerified}.</p>
