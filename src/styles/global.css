@@ -3159,6 +3159,82 @@ html:not([data-locale='fr']) .lang-fr {
   color: #555;
 }
 
+.symbols-panel {
+  margin: 1.35rem 0 0;
+}
+
+.symbols-panel > .lede {
+  margin: 0.35rem 0 0;
+  max-width: 40rem;
+}
+
+.symbols-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  gap: 0.85rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.symbol-figure {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  min-width: 0;
+}
+
+.symbol-frame {
+  display: grid;
+  place-items: center;
+  min-height: 7.5rem;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background:
+    linear-gradient(180deg, color-mix(in oklab, var(--surface) 88%, var(--brand-soft)), var(--surface));
+}
+
+.symbol-frame img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 5.5rem;
+  object-fit: contain;
+}
+
+.symbol-figure.tall .symbol-frame {
+  min-height: 9.5rem;
+}
+
+.symbol-figure.tall .symbol-frame img {
+  max-height: 7.5rem;
+}
+
+.symbol-figure figcaption {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.symbol-figure figcaption strong {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.symbol-figure figcaption span {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.symbols-credit {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
 .anthem {
   margin-top: 1.5rem;
   padding-top: 1.25rem;
@@ -3264,6 +3340,27 @@ html:not([data-locale='fr']) .lang-fr {
 
   .officials dt {
     color: #000;
+  }
+
+  .symbols-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .symbol-figure,
+  .symbol-frame {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .symbol-frame {
+    background: transparent;
+    border-color: #999;
+  }
+
+  .symbol-figure figcaption span,
+  .symbols-credit {
+    color: #444;
   }
 
   .prose a {

@@ -439,6 +439,29 @@ const en: Dict = {
   'anthem.hear': 'Hear the anthem',
   'anthem.english': 'English lyrics',
   'anthem.french': 'French lyrics',
+  'symbols.title': 'Know these by sight',
+  'symbols.lede':
+    'Flags and emblems show up as recognition questions. Match each image to the name before you sit the test.',
+  'symbols.credit':
+    'Artwork from Wikimedia Commons for study recognition. Official symbols have use rules beyond copyright.',
+  'symbols.nationalFlag': 'National Flag',
+  'symbols.nationalFlagNote': 'Adopted 1965',
+  'symbols.nationalFlagAlt': 'National Flag of Canada: red and white with a red maple leaf',
+  'symbols.redEnsign': 'Canadian Red Ensign',
+  'symbols.redEnsignNote': 'Previous flag, to 1965',
+  'symbols.redEnsignAlt': 'Canadian Red Ensign, the previous national flag used until 1965',
+  'symbols.royalUnion': 'Royal Union Flag',
+  'symbols.royalUnionNote': 'Commonwealth and Crown',
+  'symbols.royalUnionAlt': 'Royal Union Flag, also called the Union Jack',
+  'symbols.mapleLeaf': 'Maple leaf',
+  'symbols.mapleLeafNote': 'On the flag and beyond',
+  'symbols.mapleLeafAlt': 'Red maple leaf',
+  'symbols.fleurDeLis': 'Fleur-de-lis',
+  'symbols.fleurDeLisNote': 'French-Canadian heritage',
+  'symbols.fleurDeLisAlt': 'Gold fleur-de-lis',
+  'symbols.arms': 'Arms of Canada',
+  'symbols.armsNote': 'National emblem',
+  'symbols.armsAlt': 'Arms of Canada, the national coat of arms',
   'home.disclaimer': 'Independent practice, not the official test',
   'chapter.officialTitle': 'Read more',
   'chapter.officialLede':
@@ -884,6 +907,29 @@ const fr: Dict = {
   'anthem.hear': 'Écouter l’hymne',
   'anthem.english': 'Paroles anglaises',
   'anthem.french': 'Paroles françaises',
+  'symbols.title': 'À reconnaître d’un coup d’œil',
+  'symbols.lede':
+    'Les drapeaux et emblèmes reviennent en questions de reconnaissance. Associez chaque image au nom avant l’examen.',
+  'symbols.credit':
+    'Images de Wikimedia Commons pour l’étude. Les symboles officiels ont des règles d’usage au-delà du droit d’auteur.',
+  'symbols.nationalFlag': 'Drapeau national',
+  'symbols.nationalFlagNote': 'Adopté en 1965',
+  'symbols.nationalFlagAlt': 'Drapeau national du Canada : rouge et blanc avec une feuille d’érable rouge',
+  'symbols.redEnsign': 'Red Ensign canadien',
+  'symbols.redEnsignNote': 'Ancien drapeau, jusqu’en 1965',
+  'symbols.redEnsignAlt': 'Red Ensign canadien, l’ancien drapeau national utilisé jusqu’en 1965',
+  'symbols.royalUnion': 'Drapeau royal de l’Union',
+  'symbols.royalUnionNote': 'Commonwealth et Couronne',
+  'symbols.royalUnionAlt': 'Drapeau royal de l’Union, aussi appelé Union Jack',
+  'symbols.mapleLeaf': 'Feuille d’érable',
+  'symbols.mapleLeafNote': 'Sur le drapeau et ailleurs',
+  'symbols.mapleLeafAlt': 'Feuille d’érable rouge',
+  'symbols.fleurDeLis': 'Fleur de lys',
+  'symbols.fleurDeLisNote': 'Patrimoine canadien-français',
+  'symbols.fleurDeLisAlt': 'Fleur de lys dorée',
+  'symbols.arms': 'Armoiries du Canada',
+  'symbols.armsNote': 'Emblème national',
+  'symbols.armsAlt': 'Armoiries du Canada, les armes nationales',
   'home.disclaimer': 'Exercice indépendant, pas l’examen officiel',
   'chapter.officialTitle': 'En lire plus',
   'chapter.officialLede':
@@ -1036,6 +1082,12 @@ export function applyDocumentLocale(locale: Locale) {
     const key = el.dataset.i18nPlaceholder;
     if (key) {
       el.setAttribute('placeholder', t(key, locale));
+    }
+  });
+  document.querySelectorAll<HTMLImageElement>('[data-i18n-alt]').forEach((el) => {
+    const key = el.dataset.i18nAlt;
+    if (key) {
+      el.setAttribute('alt', t(key, locale));
     }
   });
 }

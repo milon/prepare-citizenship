@@ -1,0 +1,98 @@
+---
+import { withBase } from '../lib/paths';
+
+const symbols = [
+  {
+    src: '/symbols/national-flag.svg',
+    altKey: 'symbols.nationalFlagAlt',
+    alt: 'National Flag of Canada: red and white with a red maple leaf',
+    labelKey: 'symbols.nationalFlag',
+    label: 'National Flag',
+    noteKey: 'symbols.nationalFlagNote',
+    note: 'Adopted 1965',
+  },
+  {
+    src: '/symbols/canadian-red-ensign.svg',
+    altKey: 'symbols.redEnsignAlt',
+    alt: 'Canadian Red Ensign, the previous national flag used until 1965',
+    labelKey: 'symbols.redEnsign',
+    label: 'Canadian Red Ensign',
+    noteKey: 'symbols.redEnsignNote',
+    note: 'Previous flag, to 1965',
+  },
+  {
+    src: '/symbols/royal-union-flag.svg',
+    altKey: 'symbols.royalUnionAlt',
+    alt: 'Royal Union Flag, also called the Union Jack',
+    labelKey: 'symbols.royalUnion',
+    label: 'Royal Union Flag',
+    noteKey: 'symbols.royalUnionNote',
+    note: 'Commonwealth and Crown',
+  },
+  {
+    src: '/symbols/maple-leaf.svg',
+    altKey: 'symbols.mapleLeafAlt',
+    alt: 'Red maple leaf',
+    labelKey: 'symbols.mapleLeaf',
+    label: 'Maple leaf',
+    noteKey: 'symbols.mapleLeafNote',
+    note: 'On the flag and beyond',
+  },
+  {
+    src: '/symbols/fleur-de-lis.svg',
+    altKey: 'symbols.fleurDeLisAlt',
+    alt: 'Gold fleur-de-lis',
+    labelKey: 'symbols.fleurDeLis',
+    label: 'Fleur-de-lis',
+    noteKey: 'symbols.fleurDeLisNote',
+    note: 'French-Canadian heritage',
+  },
+  {
+    src: '/symbols/arms-of-canada.svg',
+    altKey: 'symbols.armsAlt',
+    alt: 'Arms of Canada, the national coat of arms',
+    labelKey: 'symbols.arms',
+    label: 'Arms of Canada',
+    noteKey: 'symbols.armsNote',
+    note: 'National emblem',
+    tall: true,
+  },
+] as const;
+---
+
+<section class="symbols-panel" aria-labelledby="symbols-heading">
+  <h2 id="symbols-heading" data-i18n="symbols.title">Know these by sight</h2>
+  <p class="lede" data-i18n="symbols.lede">
+    Flags and emblems show up as recognition questions. Match each image to the name
+    before you sit the test.
+  </p>
+  <ul class="symbols-grid">
+    {
+      symbols.map((symbol) => (
+        <li>
+          <figure class:list={['symbol-figure', { tall: symbol.tall }]}>
+            <div class="symbol-frame">
+              <img
+                src={withBase(symbol.src)}
+                alt={symbol.alt}
+                data-i18n-alt={symbol.altKey}
+                width={symbol.tall ? 180 : 240}
+                height={symbol.tall ? 240 : 120}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption>
+              <strong data-i18n={symbol.labelKey}>{symbol.label}</strong>
+              <span data-i18n={symbol.noteKey}>{symbol.note}</span>
+            </figcaption>
+          </figure>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="symbols-credit" data-i18n="symbols.credit">
+    Artwork from Wikimedia Commons for study recognition. Official symbols have use
+    rules beyond copyright.
+  </p>
+</section>

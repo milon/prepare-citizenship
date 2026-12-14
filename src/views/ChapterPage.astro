@@ -5,6 +5,7 @@ import CanadaCapitalsMap from '../components/CanadaCapitalsMap.astro';
 import ChapterNav from '../components/ChapterNav.astro';
 import Icon from '../components/Icon.astro';
 import SpeakButton from '../components/SpeakButton.astro';
+import SymbolsPanel from '../components/SymbolsPanel.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { OFFICIAL_PDF_URL, OFFICIAL_PDF_URL_FR } from '../lib/faq';
 import { officialChapterUrl } from '../lib/official-sources';
@@ -118,6 +119,12 @@ const locale = localeFromPathname(Astro.url.pathname);
       }
 
       {entry.id === 'canadas-regions' && <CanadaCapitalsMap />}
+
+      {
+        entry.data.chapter === 'canadian-symbols' && !entry.data.regionGroup && (
+          <SymbolsPanel />
+        )
+      }
 
       <div class="prose lang-en">
         <Content />
