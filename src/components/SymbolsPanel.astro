@@ -1,7 +1,18 @@
 ---
 import { withBase } from '../lib/paths';
 
-const symbols = [
+type SymbolItem = {
+  src: string;
+  altKey: string;
+  alt: string;
+  labelKey: string;
+  label: string;
+  noteKey: string;
+  note: string;
+  tall?: boolean;
+};
+
+const symbols: SymbolItem[] = [
   {
     src: '/symbols/national-flag.svg',
     altKey: 'symbols.nationalFlagAlt',
@@ -57,7 +68,7 @@ const symbols = [
     note: 'National emblem',
     tall: true,
   },
-] as const;
+];
 ---
 
 <section class="symbols-panel" aria-labelledby="symbols-heading">
